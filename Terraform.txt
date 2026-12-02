@@ -1,0 +1,42 @@
+Terraform 
+
+After a long time, I've come to the form, 
+Let's talk about a cool IAC tool, terraform. 
+
+An opensource by Hash-i-corp, 
+To avoid production timewarp, 
+From servers import ec2,
+Run SERVER, foo
+
+Sys Admin to DevOps what everyone use, 
+Explain you the terraform without making confuse. 
+
+We'll get cost management and consistency, 
+Also collaboration and time efficiency, 
+Do version control and maintain scalability,
+Ngl, this'll reduced human error in reality. 
+
+Let's init, validate and plan with joy, 
+If not in requirement, please destroy. 
+
+Also please install autocomplete,
+Every commands don't need to be remember, 
+For external platforms or APIs,
+Use a plugin to communicate, called provider.
+
+Depth to the terrafom core, 
+Without being bore, 
+Process configuration, manage state,
+Executes workflow without ignore. 
+
+To Communicate with cloud APIs for manage resources, 
+There is a term, called terraform provider, 
+Terraform core is believed as engine,
+Where terraform provider as a connector. 
+
+Always define the provider version constrants, 
+Also test before the production, 
+Please lock the provider selection, 
+Keep safe the credentials while authentication. 
+
+
